@@ -184,7 +184,8 @@
       intro: 'Lock up and go residences with calm desk sorting between buyers, executive leasing enquiries, and body corporate questions.',
       before: 'Modern apartment complexes juggle three very different conversations: unit purchasers, executive tenants, and body corporate resident requests, often all landing on one stressed desk.',
       solved: 'Sorts sales, letting, and body corporate queries immediately, explains short term letting and pet rules in plain English, and follows up on Day 1 with suite availability. The lifestyle story focuses on effortless daily living: secure access, backup power and water, quiet work lounges, and evening terrace views.',
-      last: 'After a couple of weeks, sales, letting, and resident questions stay cleanly separated, responses are faster, and the right desks start each day ready.'
+      last: 'After a couple of weeks, sales, letting, and resident questions stay cleanly separated, responses are faster, and the right desks start each day ready.',
+      liveUrl: 'https://andileduma.github.io/atelier-44-residences/index.html'
     },
     'tideline': {
       kind: 'concept',
@@ -376,7 +377,8 @@
       ${entry.kind === 'concept' || entry.kind === 'walkthrough' ? '' : ''}
       ${bodyHtml}
       <div class="modal-cta-row">
-        <a href="index.html#conversation" class="btn-pill btn-dark" id="modal-cta-link">Start a conversation <span class="arrow-circle">→</span></a>
+        ${entry.liveUrl ? `<a href="${escapeHtml(entry.liveUrl)}" class="btn-pill btn-dark" target="_blank" rel="noopener noreferrer">Visit live concept site <span class="arrow-circle">→</span></a>` : ''}
+        <a href="index.html#conversation" class="btn-pill ${entry.liveUrl ? '' : 'btn-dark'}" id="modal-cta-link">Start a conversation <span class="arrow-circle">→</span></a>
       </div>
     `;
 

@@ -2048,3 +2048,66 @@ button {
     max-height: 260px;
   }
 }
+
+/* Atelier 44 Residences dedicated concept container */
+.atelier-feature-shell {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 40px;
+  align-items: center;
+  background: var(--bg-sand);
+  border: 1px solid var(--border-light);
+  border-radius: 28px;
+  padding: 32px;
+}
+.atelier-cover {
+  margin: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--bg-stone);
+  aspect-ratio: 16 / 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.atelier-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.atelier-feature-body h2 {
+  margin: 8px 0 10px;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  line-height: 1.15;
+}
+.atelier-feature-body .work-meta {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--ink-muted, #6f665a);
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.atelier-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 22px;
+}
+.atelier-actions .btn-pill {
+  cursor: pointer;
+}
+.atelier-link-note {
+  margin-top: 14px;
+  font-size: 0.86rem;
+  color: var(--ink-muted, #6f665a);
+}
+
+@media (max-width: 768px) {
+  .atelier-feature-shell {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 24px;
+  }
+}
