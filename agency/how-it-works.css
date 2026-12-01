@@ -422,4 +422,7 @@
     padding: 34px 22px;
     min-height: 320px;
   }
+  .floating-demo-btn {
+    bottom: 16px;
+  }
 }
