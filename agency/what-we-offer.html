@@ -7,7 +7,7 @@
   <meta name="description" content="Two focused pieces of work for South African estates: a lifestyle first estate website and a complete pre viewing enquiry desk.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,7 +16,9 @@
     <div class="container">
       <nav class="nav-shell" aria-label="Primary navigation">
         <a href="index.html" class="brand-mark">
-          <span class="brand-dot" aria-hidden="true"></span>
+          <svg class="brand-glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M2 12L6.5 5.5L9.5 9.5L11.5 7L14 12H2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
           <span>Ridgeline Studio</span>
         </a>
 
@@ -29,10 +31,13 @@
         </div>
 
         <div class="nav-actions">
-          <a href="index.html#conversation" class="btn-pill btn-dark">
-            Start a conversation <span class="arrow-circle" aria-hidden="true">→</span>
+          <a href="index.html#conversation" class="btn btn-sm btn-primary">
+            <span>Start a conversation</span>
+            <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
-          <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+          <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+            <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 4.5H13.5M2.5 8H13.5M2.5 11.5H13.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
         </div>
       </nav>
 
@@ -44,8 +49,9 @@
           <a href="index.html#enquiry-desk">The Enquiry Desk</a>
           <a href="about-ridgeline.html">About Ridgeline</a>
         </div>
-        <a href="index.html#conversation" class="btn-pill btn-dark" style="width:100%;">
-          Start a conversation <span class="arrow-circle" aria-hidden="true">→</span>
+        <a href="index.html#conversation" class="btn btn-primary" style="width:100%;">
+          <span>Start a conversation</span>
+          <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
       </div>
     </div>
@@ -55,7 +61,7 @@
     <section class="page-hero">
       <div class="container">
         <p class="eyebrow">What we offer</p>
-        <h1>Two focused pieces of work, <span class="serif-italic">separately or together</span></h1>
+        <h1>Two focused pieces of work, separately or together</h1>
         <p>A lifestyle first estate website and a complete pre viewing enquiry desk. Built for residential estates, HOA boards, and property developers across KwaZulu Natal and the Western Cape.</p>
       </div>
     </section>
@@ -64,15 +70,15 @@
       <div class="container">
         <div class="offers-grid">
           <div class="offer-card">
-            <span class="offer-num">01.</span>
+            <span class="offer-num">01</span>
             <h3>The Estate Website</h3>
             <p>
-              A lifestyle first website shaped around how families actually choose a community. Selling morning rhythm, security, and place rather than dry stand tables. Including complimentary fixes for broken homepage links and missing enquiry forms.
+              A lifestyle first website shaped around how families actually choose a community. Selling morning rhythm, security, and place rather than dry stand tables, including complimentary fixes for broken homepage links and missing enquiry forms.
             </p>
           </div>
 
           <div class="offer-card">
-            <span class="offer-num">02.</span>
+            <span class="offer-num">02</span>
             <h3>The Enquiry Desk</h3>
             <p>
               A complete pre viewing reply and sorting desk behind your website. Two minute replies 24/7, right person sorting, plain English rule answers, and gentle Day 1 and Day 2 lifestyle follow ups.
@@ -134,7 +140,10 @@
         </div>
 
         <div style="margin-top:32px;">
-          <a href="index.html#conversation" class="btn-pill btn-dark">Start a conversation <span class="arrow-circle" aria-hidden="true">→</span></a>
+          <a href="index.html#conversation" class="btn btn-primary">
+            <span>Start a conversation</span>
+            <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
         </div>
       </div>
     </section>
@@ -144,11 +153,13 @@
     <div class="container">
       <div class="footer-top">
         <div>
-          <a href="index.html" class="brand-mark" style="margin-bottom:12px;">
-            <span class="brand-dot" aria-hidden="true"></span>
+          <a href="index.html" class="brand-mark">
+            <svg class="brand-glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2 12L6.5 5.5L9.5 9.5L11.5 7L14 12H2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
             <span>Ridgeline Studio</span>
           </a>
-          <p style="margin:0;max-width:340px;color:var(--ink-muted);">
+          <p class="footer-summary">
             Lifestyle first websites and warm two minute enquiry desks for residential estates, HOA boards, and property developers in KwaZulu Natal and the Western Cape.
           </p>
         </div>
@@ -175,20 +186,22 @@
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 Ridgeline Studio. KwaZulu Natal and Western Cape.</span>
-        <span>All concept estates are clearly labelled as Ridgeline Studio concepts.</span>
+        <span>© 2026 Ridgeline Studio · KwaZulu Natal and Western Cape</span>
+        <span>All concept estates are clearly labelled as Ridgeline Studio concepts</span>
       </div>
     </div>
   </footer>
 
   <a id="floating-demo" class="floating-demo-btn" href="index.html#live-demo" aria-label="Try the live enquiry demo before booking a call">
     <span>Try live enquiry demo</span>
-    <span aria-hidden="true">→</span>
+    <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </a>
 
   <div id="site-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Details">
     <div class="modal-dialog">
-      <button type="button" id="modal-close" class="modal-close" aria-label="Close">✕</button>
+      <button type="button" id="modal-close" class="modal-close" aria-label="Close">
+        <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
       <div id="modal-body" class="modal-content"></div>
     </div>
   </div>

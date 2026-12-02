@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ridgeline Studio: Lifestyle Websites and Warm Enquiry Desks for South African Estates</title>
+  <title>Ridgeline Studio | Lifestyle Websites and Warm Enquiry Desks</title>
   <meta name="description" content="Ridgeline Studio designs lifestyle first websites and calm two minute enquiry desks for residential estates, HOA boards, and property developers in KwaZulu Natal and the Western Cape.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,7 +16,9 @@
     <div class="container">
       <nav class="nav-shell" aria-label="Primary navigation">
         <a href="index.html" class="brand-mark">
-          <span class="brand-dot" aria-hidden="true"></span>
+          <svg class="brand-glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M2 12L6.5 5.5L9.5 9.5L11.5 7L14 12H2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
           <span>Ridgeline Studio</span>
         </a>
 
@@ -29,10 +31,13 @@
         </div>
 
         <div class="nav-actions">
-          <a href="index.html#conversation" class="btn-pill btn-dark">
-            Start a conversation <span class="arrow-circle" aria-hidden="true">→</span>
+          <a href="index.html#conversation" class="btn btn-sm btn-primary">
+            <span>Start a conversation</span>
+            <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
-          <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+          <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+            <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 4.5H13.5M2.5 8H13.5M2.5 11.5H13.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
         </div>
       </nav>
 
@@ -44,8 +49,9 @@
           <a href="index.html#enquiry-desk">The Enquiry Desk</a>
           <a href="about-ridgeline.html">About Ridgeline</a>
         </div>
-        <a href="index.html#conversation" class="btn-pill btn-dark" style="width:100%;">
-          Start a conversation <span class="arrow-circle" aria-hidden="true">→</span>
+        <a href="index.html#conversation" class="btn btn-primary" style="width:100%;">
+          <span>Start a conversation</span>
+          <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
       </div>
     </div>
@@ -59,43 +65,25 @@
             class="hero-bg"
             src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=80"
             alt="Sunlit residential estate architecture surrounded by trees and stone terraces"
+            fetchpriority="high"
           >
           <div class="hero-scrim" aria-hidden="true"></div>
 
           <div class="hero-content">
-            <span class="hero-tag">KwaZulu Natal and Western Cape Estates</span>
-            <h1 class="hero-title">
-              Where families <span class="serif-italic">feel the lifestyle</span> before they visit.
-            </h1>
+            <p class="hero-meta">KwaZulu Natal and Western Cape residential estates</p>
+            <h1 class="hero-title">Where families feel the lifestyle before they visit</h1>
             <p class="hero-sub">
-              We craft calm lifestyle led websites and a warm two minute enquiry desk for South African residential estates, HOA boards, and property developers.
+              Calm estate websites and a two minute enquiry desk for South African residential communities, HOA boards, and property developers.
             </p>
             <div class="hero-ctas">
-              <a href="index.html#conversation" class="btn-pill btn-light">
-                Start a conversation <span class="arrow-circle" aria-hidden="true">→</span>
+              <a href="index.html#conversation" class="btn btn-light">
+                <span>Start a conversation</span>
+                <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </a>
-              <a href="our-work.html" class="hero-text-link">See our work →</a>
+              <a href="our-work.html" class="btn btn-ghost-dark">
+                <span>See our work</span>
+              </a>
             </div>
-          </div>
-
-          <div class="hero-dock" aria-label="Estate focus areas">
-            <div class="dock-item">
-              <span class="dock-label">Who we serve</span>
-              <span class="dock-value">Estates, HOAs and Developers</span>
-            </div>
-            <div class="dock-item">
-              <span class="dock-label">First reply</span>
-              <span class="dock-value">Under 2 minutes, 24/7</span>
-            </div>
-            <div class="dock-item">
-              <span class="dock-label">Follow up</span>
-              <span class="dock-value">Day 1 and Day 2 lifestyle notes</span>
-            </div>
-            <div class="dock-item">
-              <span class="dock-label">Regions</span>
-              <span class="dock-value">KZN and Western Cape</span>
-            </div>
-            <a href="our-work.html" class="btn-pill btn-dark">Explore work</a>
           </div>
         </div>
       </div>
@@ -106,11 +94,9 @@
         <div class="editorial-grid">
           <p class="eyebrow">What we do</p>
           <div>
-            <h2 class="editorial-statement">
-              Your estate offers a <span class="serif-italic">considered way of living</span>. Your website and enquiry desk should greet families with the same quiet care.
-            </h2>
+            <h2 class="editorial-statement">Your estate offers a considered way of living, and your website should greet families with the same quiet care</h2>
             <p class="editorial-body">
-              We pair unhurried lifestyle first estate websites with a complete pre viewing enquiry desk. Families feel the daily rhythm of your community online, and every question reaches the right person within two minutes.
+              We pair unhurried estate websites with a complete pre viewing enquiry desk. Families feel the daily rhythm of your community online, and every question reaches the right person within two minutes.
             </p>
           </div>
         </div>
@@ -125,7 +111,7 @@
             <p class="stat-caption">Evening and Sunday cover while the estate office is closed</p>
           </div>
           <div class="stat-item">
-            <p class="stat-num">Day 1 + 2</p>
+            <p class="stat-num">Day 1 and 2</p>
             <p class="stat-caption">Gentle lifestyle follow ups that guide quiet buyers to viewings</p>
           </div>
           <div class="stat-item">
@@ -136,18 +122,21 @@
       </div>
     </section>
 
-    <section id="live-concepts" class="section-tight live-concepts-band">
+    <section id="live-concepts" class="section-tight">
       <div class="container">
         <div class="work-header">
           <div>
             <p class="eyebrow">Live concept flagships</p>
-            <h2>Three estate websites you can <span class="serif-italic">walk through today</span></h2>
+            <h2>Three estate websites you can walk through today</h2>
           </div>
-          <a href="our-work.html" class="btn-pill btn-ghost-light">View all work <span class="arrow-circle" aria-hidden="true">→</span></a>
+          <a href="our-work.html" class="btn btn-sm btn-secondary">
+            <span>View all work</span>
+            <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
         </div>
 
         <div class="live-concepts-grid">
-          <article class="work-card live-concept-card">
+          <article class="work-card">
             <div class="work-thumb">
               <img src="https://andileduma.github.io/klipdrift-links/images/hero-fairway.jpg" alt="Klipdrift Links and Country Club golden sunrise fairway">
               <span class="status-tag is-live"><span class="live-dot" aria-hidden="true"></span>Live Ridgeline concept</span>
@@ -156,14 +145,20 @@
               <span class="work-meta">Blueprint 01 · Golf and Coastal Estuary Estate</span>
               <h3>Klipdrift Links and Country Club</h3>
               <p>420 hectare championship links parkland and coastal estuary sanctuary in KwaZulu Natal, complete with residence floor plans and a guided buyer enquiry flow.</p>
-              <div class="work-footer work-footer-actions">
-                <a class="btn-pill btn-dark btn-compact" href="https://andileduma.github.io/klipdrift-links/" target="_blank" rel="noopener noreferrer">Visit live site <span class="arrow-circle" aria-hidden="true">→</span></a>
-                <button type="button" class="work-open-btn" data-modal="klipdrift">Read study →</button>
+              <div class="work-footer">
+                <a class="btn btn-sm btn-dark" href="https://andileduma.github.io/klipdrift-links/" target="_blank" rel="noopener noreferrer">
+                  <span>Visit live site</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6.5 4.5H11.5V9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <button type="button" class="work-open-btn" data-modal="klipdrift">
+                  <span>Read study</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
               </div>
             </div>
           </article>
 
-          <article class="work-card live-concept-card">
+          <article class="work-card">
             <div class="work-thumb">
               <img src="https://andileduma.github.io/oakhaven-farmstead/images/hero-paddocks.jpg" alt="Oakhaven Farmstead and Agrihood morning pastures and horses">
               <span class="status-tag is-live"><span class="live-dot" aria-hidden="true"></span>Live Ridgeline concept</span>
@@ -172,14 +167,20 @@
               <span class="work-meta">Blueprint 02 · Farmstead and Equestrian Agrihood</span>
               <h3>Oakhaven Farmstead and Agrihood</h3>
               <p>580 hectare sheltered working farmstead and equestrian valley community showcasing orchards, horse trails, homestead stands, and plain English architect guidelines.</p>
-              <div class="work-footer work-footer-actions">
-                <a class="btn-pill btn-dark btn-compact" href="https://andileduma.github.io/oakhaven-farmstead/" target="_blank" rel="noopener noreferrer">Visit live site <span class="arrow-circle" aria-hidden="true">→</span></a>
-                <button type="button" class="work-open-btn" data-modal="oakhaven">Read study →</button>
+              <div class="work-footer">
+                <a class="btn btn-sm btn-dark" href="https://andileduma.github.io/oakhaven-farmstead/" target="_blank" rel="noopener noreferrer">
+                  <span>Visit live site</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6.5 4.5H11.5V9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <button type="button" class="work-open-btn" data-modal="oakhaven">
+                  <span>Read study</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
               </div>
             </div>
           </article>
 
-          <article class="work-card live-concept-card">
+          <article class="work-card">
             <div class="work-thumb">
               <img src="https://andileduma.github.io/atelier-44-residences/images/hero-precinct-dusk.jpg" alt="Atelier 44 Residences contemporary stone apartment precinct at dusk">
               <span class="status-tag is-live"><span class="live-dot" aria-hidden="true"></span>Live Ridgeline concept</span>
@@ -188,9 +189,15 @@
               <span class="work-meta">Blueprint 04 · Apartment Complex and Urban Precinct</span>
               <h3>Atelier 44 Residences</h3>
               <p>84 bespoke lock up and go residences in an urban coastal precinct, balancing penthouse living, investor yield clarity, and calm multi desk enquiry sorting.</p>
-              <div class="work-footer work-footer-actions">
-                <a class="btn-pill btn-dark btn-compact" href="https://andileduma.github.io/atelier-44-residences/" target="_blank" rel="noopener noreferrer">Visit live site <span class="arrow-circle" aria-hidden="true">→</span></a>
-                <button type="button" class="work-open-btn" data-modal="atelier44">Read study →</button>
+              <div class="work-footer">
+                <a class="btn btn-sm btn-dark" href="https://andileduma.github.io/atelier-44-residences/" target="_blank" rel="noopener noreferrer">
+                  <span>Visit live site</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6.5 4.5H11.5V9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <button type="button" class="work-open-btn" data-modal="atelier44">
+                  <span>Read study</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
               </div>
             </div>
           </article>
@@ -203,46 +210,52 @@
         <div class="editorial-grid">
           <p class="eyebrow eyebrow-dark">The Enquiry Desk</p>
           <div>
-            <h2 class="editorial-statement">
-              Five quiet hospitality habits working behind your website <span class="serif-italic">day and night</span>.
-            </h2>
+            <h2 class="editorial-statement">Five quiet hospitality habits working behind your website day and night</h2>
             <p class="editorial-body">
               No robotic chat pop ups and no heavy rulebook downloads. Just warm written replies in your estate's own voice that answer the visitor's exact question and brief the right desk.
             </p>
           </div>
         </div>
 
-        <div class="pillars-grid">
-          <div class="pillar-tile">
-            <span class="pillar-index">01</span>
-            <h3>24/7 Sub 2 Minute Warm Reply</h3>
-            <p>Instant estate branded confirmation within two minutes so high intent buyers never feel ignored. Evenings and weekends included.</p>
+        <div class="desk-split">
+          <div class="desk-split-intro">
+            <p class="eyebrow eyebrow-dark">Built for estate offices</p>
+            <h3>Protection for reception and clarity for buyers</h3>
+            <p>Every enquiry is read, answered in plain English, and delivered straight to the right person before Monday morning begins.</p>
           </div>
-          <div class="pillar-tile">
-            <span class="pillar-index">02</span>
-            <h3>Smart Desk Sorting</h3>
-            <p>Routes every message directly to Sales, Marketing and Letting, or HOA and Architectural Compliance so each desk receives only what belongs to it.</p>
-          </div>
-          <div class="pillar-tile">
-            <span class="pillar-index">03</span>
-            <h3>Trained Plain English Rulebook Answers</h3>
-            <p>Trained on your architectural guidelines, levy schedules, and conduct rules to answer the exact question clearly instead of dumping heavy 60 MB files.</p>
-          </div>
-          <div class="pillar-tile">
-            <span class="pillar-index">04</span>
-            <h3>Day 1 and Day 2 Lifestyle Follow Up</h3>
-            <p>Gentle narrative follow ups rooted in daily estate life that bring undecided families back to schedule a private viewing.</p>
-          </div>
-          <div class="pillar-tile">
-            <span class="pillar-index">05</span>
-            <h3>After Hours and Weekend Coverage</h3>
-            <p>Captures peak evening and Sunday family research windows so your team starts Monday morning with pre briefed viewings.</p>
+
+          <div class="habits-ledger">
+            <div class="habit-row">
+              <span class="habit-num">01</span>
+              <h4>Sub 2 minute warm reply</h4>
+              <p>Instant estate branded confirmation within two minutes so serious buyers never wait in silence, evenings and weekends included.</p>
+            </div>
+            <div class="habit-row">
+              <span class="habit-num">02</span>
+              <h4>Smart desk sorting</h4>
+              <p>Routes every message straight to Sales, Marketing and Letting, or HOA and Architectural Compliance so each desk receives only what belongs to it.</p>
+            </div>
+            <div class="habit-row">
+              <span class="habit-num">03</span>
+              <h4>Plain English rulebook answers</h4>
+              <p>Trained on your architectural guidelines, levy schedules, and conduct rules to answer the exact question clearly instead of sending 60 MB files.</p>
+            </div>
+            <div class="habit-row">
+              <span class="habit-num">04</span>
+              <h4>Day 1 and Day 2 follow up</h4>
+              <p>Gentle narrative notes rooted in daily estate life that bring quiet, undecided families back to book a private viewing.</p>
+            </div>
+            <div class="habit-row">
+              <span class="habit-num">05</span>
+              <h4>After hours and weekend cover</h4>
+              <p>Captures evening and Sunday family research windows so your sales team starts Monday morning with pre briefed viewings.</p>
+            </div>
           </div>
         </div>
 
         <div id="live-demo" class="desk-preview" aria-label="Sample enquiry desk replies">
           <div class="desk-scenarios">
-            <p class="eyebrow eyebrow-dark" style="margin-bottom:6px;">Try the live enquiry demo</p>
+            <p class="desk-scenarios-label">Try the live enquiry demo</p>
             <button type="button" class="scenario-btn active" data-scenario="family">
               <strong>Sunday family enquiry</strong>
               <span>Asking about pets, build timelines and viewing</span>
@@ -259,8 +272,8 @@
 
           <div class="desk-output">
             <div class="desk-output-top">
-              <span class="desk-route-badge" id="desk-route">Sorted to: Private Sales Desk + Plain English Rule Answer</span>
-              <span id="desk-timing" style="color:var(--ink-muted);">Replied in 1 min 18 sec · Sunday 19:42</span>
+              <span class="desk-route-badge" id="desk-route">Sorted to: Private Sales Desk and Plain English Rule Answer</span>
+              <span class="desk-timing" id="desk-timing">Replied in 1 min 18 sec · Sunday 19:42</span>
             </div>
             <h3 class="desk-reply-subject" id="desk-subject">Your question on pets, school runs, and viewing the estate</h3>
             <p class="desk-reply-body" id="desk-body">Good evening Sarah,
@@ -281,27 +294,32 @@ Our senior sales consultant has your note and preferred Saturday morning window 
         <div class="booking-panel">
           <div class="booking-copy">
             <p class="eyebrow">Book a call</p>
-            <h2>Choose a quiet time that suits you.</h2>
-            <p>Pick a date and time. No sales pressure. We will confirm your requested time.</p>
+            <h2>Choose a quiet time that suits you</h2>
+            <p>Pick a date and time with no sales pressure. We will confirm your requested slot by reply.</p>
           </div>
 
           <form id="booking-form" class="booking-form" aria-label="Book a call">
-            <div class="field">
-              <label for="booking-date">Choose a date</label>
-              <input id="booking-date" name="bookingDate" type="date" required>
+            <div class="booking-row">
+              <div class="field">
+                <label for="booking-date">Choose a date</label>
+                <input id="booking-date" name="bookingDate" type="date" required>
+              </div>
+              <div class="field">
+                <label for="booking-time">Choose a time</label>
+                <input id="booking-time" name="bookingTime" type="time" required>
+              </div>
             </div>
-            <div class="field">
-              <label for="booking-time">Choose a time</label>
-              <input id="booking-time" name="bookingTime" type="time" required>
-            </div>
-            <button type="submit" class="btn-pill btn-dark">Request this time <span class="arrow-circle" aria-hidden="true">→</span></button>
-            <p class="form-promise">Calendar and time picker only. No stacked enquiry fields.</p>
+            <button type="submit" class="btn btn-primary">
+              <span>Request this time</span>
+              <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="form-promise">Calendar and time picker only with no stacked enquiry fields</p>
           </form>
 
-          <div id="booking-success" class="form-success booking-success">
-            <p class="eyebrow" style="margin-bottom:10px;">Request received</p>
-            <h3 style="margin:0 0 12px;font-size:1.4rem;font-weight:400;">We will confirm your requested time.</h3>
-            <p id="booking-summary" style="margin:0;color:var(--ink-secondary);"></p>
+          <div id="booking-success" class="form-success">
+            <p class="eyebrow">Request received</p>
+            <h3>We will confirm your requested time</h3>
+            <p id="booking-summary"></p>
           </div>
         </div>
       </div>
@@ -311,31 +329,44 @@ Our senior sales consultant has your note and preferred Saturday morning window 
       <div class="container">
         <div class="editorial-grid">
           <p class="eyebrow">Notes</p>
-          <h2 class="editorial-statement">
-            Short perspectives for <span class="serif-italic">estate committees</span> and sales teams.
-          </h2>
+          <h2 class="editorial-statement">Short perspectives for estate committees and sales teams</h2>
         </div>
 
-        <div class="notes-grid">
-          <article class="note-card">
+        <div class="notes-list">
+          <article class="note-row">
             <span class="work-meta">Estate Hospitality</span>
-            <h3>What a prospective family feels in the first two minutes</h3>
-            <p>Why daily rhythm and calm first replies outweigh long tables of stand dimensions when families compare estates.</p>
-            <button type="button" class="work-open-btn" data-modal="note-1">Read note →</button>
+            <div>
+              <h3>What a prospective family feels in the first two minutes</h3>
+              <p>Why daily rhythm and calm first replies outweigh long tables of stand dimensions when families compare estates.</p>
+            </div>
+            <button type="button" class="work-open-btn" data-modal="note-1">
+              <span>Read note</span>
+              <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
           </article>
 
-          <article class="note-card">
+          <article class="note-row">
             <span class="work-meta">HOA and Compliance</span>
-            <h3>Why dumping a 60 MB rulebook cools down serious buyers</h3>
-            <p>How clear plain English answers to everyday pet, levy, and roof pitch questions protect both buyers and reception.</p>
-            <button type="button" class="work-open-btn" data-modal="note-2">Read note →</button>
+            <div>
+              <h3>Why dumping a 60 MB rulebook cools down serious buyers</h3>
+              <p>How clear plain English answers to everyday pet, levy, and roof pitch questions protect both buyers and reception.</p>
+            </div>
+            <button type="button" class="work-open-btn" data-modal="note-2">
+              <span>Read note</span>
+              <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
           </article>
 
-          <article class="note-card">
+          <article class="note-row">
             <span class="work-meta">Weekend Viewings</span>
-            <h3>How Sunday evening browsing decides Monday morning viewings</h3>
-            <p>Capturing the family research window after 17:00 and over weekends so your sales team starts Monday ahead.</p>
-            <button type="button" class="work-open-btn" data-modal="note-3">Read note →</button>
+            <div>
+              <h3>How Sunday evening browsing decides Monday morning viewings</h3>
+              <p>Capturing the family research window after 17:00 and over weekends so your sales team starts Monday ahead.</p>
+            </div>
+            <button type="button" class="work-open-btn" data-modal="note-3">
+              <span>Read note</span>
+              <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
           </article>
         </div>
       </div>
@@ -346,36 +377,40 @@ Our senior sales consultant has your note and preferred Saturday morning window 
         <div class="faq-wrap">
           <div>
             <p class="eyebrow">Common questions</p>
-            <h2 class="editorial-statement" style="margin-top:12px;font-size:clamp(1.7rem,2.6vw,2.3rem);">
-              Clear answers for <span class="serif-italic">estate boards</span> and managers.
-            </h2>
+            <h2 class="editorial-statement" style="margin-top:8px;">Clear answers for estate boards and managers</h2>
           </div>
 
           <div class="faq-list">
             <div class="faq-item open">
               <button type="button" class="faq-btn">
                 <span>How does pricing work?</span>
-                <span class="faq-plus" aria-hidden="true">+</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 16 16" fill="none"><path d="M8 3.5V12.5M3.5 8H12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </span>
               </button>
               <div class="faq-answer">
-                We scope every estate transparently in writing before work begins. Either as a focused Enquiry Desk setup, a full Estate Website rebuild, or both together. Operational pilot options can sit within monthly discretionary management budgets without waiting for a full AGM cycle.
+                We scope every estate transparently in writing before work begins, either as a focused Enquiry Desk setup, a full Estate Website rebuild, or both together. Operational pilot options can sit within monthly discretionary management budgets without waiting for a full AGM cycle.
               </div>
             </div>
 
             <div class="faq-item">
               <button type="button" class="faq-btn">
                 <span>How long does it take to launch?</span>
-                <span class="faq-plus" aria-hidden="true">+</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 16 16" fill="none"><path d="M8 3.5V12.5M3.5 8H12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </span>
               </button>
               <div class="faq-answer">
-                A standalone Enquiry Desk typically goes live within 10 to 14 days. A complete lifestyle website paired with the full 5 part enquiry desk launches in 3 to 4 weeks.
+                A standalone Enquiry Desk typically goes live within 10 to 14 days. A complete lifestyle website paired with the full five part enquiry desk launches in 3 to 4 weeks.
               </div>
             </div>
 
             <div class="faq-item">
               <button type="button" class="faq-btn">
                 <span>Does this replace our reception or sales team?</span>
-                <span class="faq-plus" aria-hidden="true">+</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 16 16" fill="none"><path d="M8 3.5V12.5M3.5 8H12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </span>
               </button>
               <div class="faq-answer">
                 Never. It protects them. Repetitive visitor, rule, and after hours questions are answered warmly right away, while your accredited agents and office staff focus on personal viewings and resident care.
@@ -385,7 +420,9 @@ Our senior sales consultant has your note and preferred Saturday morning window 
             <div class="faq-item">
               <button type="button" class="faq-btn">
                 <span>What if we already have a website we like?</span>
-                <span class="faq-plus" aria-hidden="true">+</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 16 16" fill="none"><path d="M8 3.5V12.5M3.5 8H12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </span>
               </button>
               <div class="faq-answer">
                 We can install The Enquiry Desk directly behind your existing website, and repair any broken homepage links or missing enquiry forms at the same time, without rebuilding pages that already work well.
@@ -395,7 +432,9 @@ Our senior sales consultant has your note and preferred Saturday morning window 
             <div class="faq-item">
               <button type="button" class="faq-btn">
                 <span>How do you handle POPIA and resident privacy?</span>
-                <span class="faq-plus" aria-hidden="true">+</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 16 16" fill="none"><path d="M8 3.5V12.5M3.5 8H12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </span>
               </button>
               <div class="faq-answer">
                 Every enquiry stays strictly within your estate's approved email desks and governance standards under POPIA. We never share, resell, or pool buyer or resident details across estates.
@@ -405,7 +444,9 @@ Our senior sales consultant has your note and preferred Saturday morning window 
             <div class="faq-item">
               <button type="button" class="faq-btn">
                 <span>What do you need from our estate to get started?</span>
-                <span class="faq-plus" aria-hidden="true">+</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 16 16" fill="none"><path d="M8 3.5V12.5M3.5 8H12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </span>
               </button>
               <div class="faq-answer">
                 Just one point of contact, your existing conduct rules or sales brochures, any photography you already have, and the email addresses for your Sales, Letting, and HOA desks.
@@ -426,13 +467,14 @@ Our senior sales consultant has your note and preferred Saturday morning window 
           >
           <div class="closing-copy">
             <p class="eyebrow eyebrow-dark">Start a conversation</p>
-            <h2>Tell us a little about <span class="serif-italic">your estate</span>.</h2>
+            <h2>Tell us a little about your estate</h2>
             <p>
               No sales pressure and no obligation to book a call before you are ready. Send a brief note on what you would like to improve and we will reply in plain English.
             </p>
             <div class="contact-lines">
               <span><strong>Region:</strong> KwaZulu Natal and Western Cape, South Africa</span>
-              <span><strong>Direct desk:</strong> Direct email and phone to be confirmed</span>
+              <span><strong>Email:</strong> <a href="mailto:andile.ridgelinestudio@gmail.com">andile.ridgelinestudio@gmail.com</a></span>
+              <span><strong>Phone:</strong> <a href="tel:+27739463659">073 946 3659</a></span>
             </div>
           </div>
 
@@ -445,38 +487,44 @@ Our senior sales consultant has your note and preferred Saturday morning window 
 
               <fieldset class="wizard-step active" data-step="0">
                 <legend class="wizard-question">What would you like to improve?</legend>
-                <p class="wizard-help">One line is enough. You can add detail on your estate board later.</p>
-                <input id="conv-note" name="note" type="text" required placeholder="e.g. Weekend enquiries piling up in reception" aria-label="What would you like to improve?">
+                <p class="wizard-help">One line is enough. You can share more detail later</p>
+                <input id="conv-note" name="note" type="text" required placeholder="Weekend enquiries piling up in reception" aria-label="What would you like to improve?">
               </fieldset>
 
-              <fieldset class="wizard-step" data-step="1">
+              <fieldset class="wizard-step" data-step="1" hidden>
                 <legend class="wizard-question">What is your name?</legend>
-                <input id="conv-name" name="name" type="text" required placeholder="e.g. Sarah van der Merwe" aria-label="What is your name?">
+                <input id="conv-name" name="name" type="text" required placeholder="Sarah van der Merwe" aria-label="What is your name?">
               </fieldset>
 
-              <fieldset class="wizard-step" data-step="2">
+              <fieldset class="wizard-step" data-step="2" hidden>
                 <legend class="wizard-question">What is your estate or organisation?</legend>
-                <input id="conv-estate" name="estate" type="text" required placeholder="e.g. Coastal or Country Estate" aria-label="What is your estate or organisation?">
+                <input id="conv-estate" name="estate" type="text" required placeholder="Estate or development name" aria-label="What is your estate or organisation?">
               </fieldset>
 
-              <fieldset class="wizard-step" data-step="3">
+              <fieldset class="wizard-step" data-step="3" hidden>
                 <legend class="wizard-question">What email or phone should we reply to?</legend>
                 <input id="conv-contact" name="contact" type="text" required placeholder="name@estate.co.za or phone number" aria-label="What email or phone should we reply to?">
               </fieldset>
 
               <div class="wizard-actions">
-                <button type="button" id="wizard-back" class="btn-pill btn-ghost-light" disabled>Back</button>
-                <button type="button" id="wizard-next" class="btn-pill btn-dark">Next <span class="arrow-circle" aria-hidden="true">→</span></button>
-                <button type="submit" id="wizard-submit" class="btn-pill btn-dark" hidden>Start a conversation <span class="arrow-circle" aria-hidden="true">→</span></button>
+                <button type="button" id="wizard-back" class="btn btn-secondary" disabled>Back</button>
+                <button type="button" id="wizard-next" class="btn btn-primary">
+                  <span>Next</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button type="submit" id="wizard-submit" class="btn btn-primary" hidden>
+                  <span>Start a conversation</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
               </div>
-              <p class="form-promise">We reply warmly in plain English. No generic templates and no pressure.</p>
+              <p class="form-promise">We reply warmly in plain English with no generic templates</p>
             </form>
 
             <div id="conversation-success" class="form-success">
-              <p class="eyebrow" style="margin-bottom:10px;">Note received</p>
-              <h3 style="margin:0 0 12px;font-size:1.5rem;font-weight:400;">Thank you for reaching out.</h3>
-              <p id="conv-summary" style="margin:0 0 20px;color:var(--ink-secondary);font-size:0.94rem;"></p>
-              <button type="button" id="conversation-reset" class="btn-pill btn-ghost-light">Send another note</button>
+              <p class="eyebrow">Note received</p>
+              <h3>Thank you for reaching out</h3>
+              <p id="conv-summary"></p>
+              <button type="button" id="conversation-reset" class="btn btn-sm btn-secondary">Send another note</button>
             </div>
           </div>
         </div>
@@ -488,11 +536,13 @@ Our senior sales consultant has your note and preferred Saturday morning window 
     <div class="container">
       <div class="footer-top">
         <div>
-          <a href="index.html" class="brand-mark" style="margin-bottom:12px;">
-            <span class="brand-dot" aria-hidden="true"></span>
+          <a href="index.html" class="brand-mark">
+            <svg class="brand-glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2 12L6.5 5.5L9.5 9.5L11.5 7L14 12H2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
             <span>Ridgeline Studio</span>
           </a>
-          <p style="margin:0;max-width:340px;color:var(--ink-muted);">
+          <p class="footer-summary">
             Lifestyle first websites and warm two minute enquiry desks for residential estates, HOA boards, and property developers in KwaZulu Natal and the Western Cape.
           </p>
         </div>
@@ -519,20 +569,22 @@ Our senior sales consultant has your note and preferred Saturday morning window 
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 Ridgeline Studio. KwaZulu Natal and Western Cape.</span>
-        <span>All concept estates are clearly labelled as Ridgeline Studio concepts.</span>
+        <span>© 2026 Ridgeline Studio · KwaZulu Natal and Western Cape</span>
+        <span>All concept estates are clearly labelled as Ridgeline Studio concepts</span>
       </div>
     </div>
   </footer>
 
   <a id="floating-demo" class="floating-demo-btn" href="index.html#live-demo" aria-label="Try the live enquiry demo before booking a call">
     <span>Try live enquiry demo</span>
-    <span aria-hidden="true">→</span>
+    <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </a>
 
   <div id="site-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Details">
     <div class="modal-dialog">
-      <button type="button" id="modal-close" class="modal-close" aria-label="Close">✕</button>
+      <button type="button" id="modal-close" class="modal-close" aria-label="Close">
+        <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
       <div id="modal-body" class="modal-content"></div>
     </div>
   </div>

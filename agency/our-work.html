@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our Work: Live Concept Websites and Studies | Ridgeline Studio</title>
+  <title>Our Work | Ridgeline Studio</title>
   <meta name="description" content="Explore three live Ridgeline Studio concept estate websites alongside a public information estate walkthrough and upcoming South African residential studies.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,7 +16,9 @@
     <div class="container">
       <nav class="nav-shell" aria-label="Primary navigation">
         <a href="index.html" class="brand-mark">
-          <span class="brand-dot" aria-hidden="true"></span>
+          <svg class="brand-glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M2 12L6.5 5.5L9.5 9.5L11.5 7L14 12H2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
           <span>Ridgeline Studio</span>
         </a>
 
@@ -29,10 +31,13 @@
         </div>
 
         <div class="nav-actions">
-          <a href="index.html#conversation" class="btn-pill btn-dark">
-            Start a conversation <span class="arrow-circle" aria-hidden="true">→</span>
+          <a href="index.html#conversation" class="btn btn-sm btn-primary">
+            <span>Start a conversation</span>
+            <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
-          <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+          <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+            <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 4.5H13.5M2.5 8H13.5M2.5 11.5H13.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
         </div>
       </nav>
 
@@ -44,8 +49,9 @@
           <a href="index.html#enquiry-desk">The Enquiry Desk</a>
           <a href="about-ridgeline.html">About Ridgeline</a>
         </div>
-        <a href="index.html#conversation" class="btn-pill btn-dark" style="width:100%;">
-          Start a conversation <span class="arrow-circle" aria-hidden="true">→</span>
+        <a href="index.html#conversation" class="btn btn-primary" style="width:100%;">
+          <span>Start a conversation</span>
+          <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
       </div>
     </div>
@@ -55,7 +61,7 @@
     <section class="page-hero">
       <div class="container">
         <p class="eyebrow">Our work</p>
-        <h1>Live concept websites and <span class="serif-italic">estate studies</span></h1>
+        <h1>Live concept websites and estate studies</h1>
         <p>Three complete interactive concept estate websites you can open in your browser today, alongside one honest walkthrough prepared from public information and two upcoming South African estate studies. Every concept is clearly labelled as a Ridgeline Studio concept, never a past client contract.</p>
       </div>
     </section>
@@ -77,7 +83,7 @@
         </div>
 
         <div class="work-grid">
-          <article id="klipdrift-links" class="work-card live-concept-card" data-type="live">
+          <article id="klipdrift-links" class="work-card" data-type="live">
             <div class="work-thumb">
               <img src="https://andileduma.github.io/klipdrift-links/images/hero-fairway.jpg" alt="Klipdrift Links and Country Club golden sunrise golf fairway overlooking coastal hills">
               <span class="status-tag is-live"><span class="live-dot" aria-hidden="true"></span>Live Ridgeline concept</span>
@@ -86,14 +92,20 @@
               <span class="work-meta">Blueprint 01 · Golf and Coastal Estuary Estate</span>
               <h3>Klipdrift Links and Country Club</h3>
               <p>420 hectare championship links parkland and coastal estuary sanctuary in KwaZulu Natal. Five full pages featuring architectural floor plans, club and HOA clarity, and a guided buyer enquiry flow.</p>
-              <div class="work-footer work-footer-actions">
-                <a class="btn-pill btn-dark btn-compact" href="https://andileduma.github.io/klipdrift-links/" target="_blank" rel="noopener noreferrer">Visit live site <span class="arrow-circle" aria-hidden="true">→</span></a>
-                <button type="button" class="work-open-btn" data-modal="klipdrift">Read study →</button>
+              <div class="work-footer">
+                <a class="btn btn-sm btn-dark" href="https://andileduma.github.io/klipdrift-links/" target="_blank" rel="noopener noreferrer">
+                  <span>Visit live site</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6.5 4.5H11.5V9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <button type="button" class="work-open-btn" data-modal="klipdrift">
+                  <span>Read study</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
               </div>
             </div>
           </article>
 
-          <article id="oakhaven-farmstead" class="work-card live-concept-card" data-type="live">
+          <article id="oakhaven-farmstead" class="work-card" data-type="live">
             <div class="work-thumb">
               <img src="https://andileduma.github.io/oakhaven-farmstead/images/hero-paddocks.jpg" alt="Oakhaven Farmstead and Agrihood horses grazing across misty valley pastures">
               <span class="status-tag is-live"><span class="live-dot" aria-hidden="true"></span>Live Ridgeline concept</span>
@@ -102,14 +114,20 @@
               <span class="work-meta">Blueprint 02 · Farmstead and Equestrian Agrihood</span>
               <h3>Oakhaven Farmstead and Agrihood</h3>
               <p>580 hectare sheltered working agrihood and equestrian valley community. Five full pages weaving orchards, horse trails, homestead stands, and plain English architect and HOA rules.</p>
-              <div class="work-footer work-footer-actions">
-                <a class="btn-pill btn-dark btn-compact" href="https://andileduma.github.io/oakhaven-farmstead/" target="_blank" rel="noopener noreferrer">Visit live site <span class="arrow-circle" aria-hidden="true">→</span></a>
-                <button type="button" class="work-open-btn" data-modal="oakhaven">Read study →</button>
+              <div class="work-footer">
+                <a class="btn btn-sm btn-dark" href="https://andileduma.github.io/oakhaven-farmstead/" target="_blank" rel="noopener noreferrer">
+                  <span>Visit live site</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6.5 4.5H11.5V9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <button type="button" class="work-open-btn" data-modal="oakhaven">
+                  <span>Read study</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
               </div>
             </div>
           </article>
 
-          <article id="atelier-44-residences" class="work-card live-concept-card" data-type="live">
+          <article id="atelier-44-residences" class="work-card" data-type="live">
             <div class="work-thumb">
               <img src="https://andileduma.github.io/atelier-44-residences/images/hero-precinct-dusk.jpg" alt="Atelier 44 Residences contemporary stone apartment building glowing at dusk">
               <span class="status-tag is-live"><span class="live-dot" aria-hidden="true"></span>Live Ridgeline concept</span>
@@ -118,9 +136,15 @@
               <span class="work-meta">Blueprint 04 · Apartment Complex and Urban Precinct</span>
               <h3>Atelier 44 Residences</h3>
               <p>84 bespoke lock up and go residences on an urban coastal ridge. Six pages spanning penthouse living, precinct life, ownership yield, and calm sorting across sales, leasing, and body corporate.</p>
-              <div class="work-footer work-footer-actions">
-                <a class="btn-pill btn-dark btn-compact" href="https://andileduma.github.io/atelier-44-residences/" target="_blank" rel="noopener noreferrer">Visit live site <span class="arrow-circle" aria-hidden="true">→</span></a>
-                <button type="button" class="work-open-btn" data-modal="atelier44">Read study →</button>
+              <div class="work-footer">
+                <a class="btn btn-sm btn-dark" href="https://andileduma.github.io/atelier-44-residences/" target="_blank" rel="noopener noreferrer">
+                  <span>Visit live site</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6.5 4.5H11.5V9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <button type="button" class="work-open-btn" data-modal="atelier44">
+                  <span>Read study</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
               </div>
             </div>
           </article>
@@ -135,7 +159,10 @@
               <h3>Farm Estate Walkthrough</h3>
               <p>A complete lifestyle homepage and pre viewing enquiry study prepared from public information for a 750 hectare Midlands farmstead community.</p>
               <div class="work-footer">
-                <button type="button" class="work-open-btn" data-modal="farm-walkthrough">Read study →</button>
+                <button type="button" class="work-open-btn" data-modal="farm-walkthrough">
+                  <span>Read study</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
               </div>
             </div>
           </article>
@@ -150,7 +177,10 @@
               <h3>Tideline Dune Sanctuary</h3>
               <p>Indigenous dune forest living with weekend and holiday enquiry cover so coastal buyers are greeted while visiting the shore.</p>
               <div class="work-footer">
-                <button type="button" class="work-open-btn" data-modal="tideline">Explore study →</button>
+                <button type="button" class="work-open-btn" data-modal="tideline">
+                  <span>Explore study</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
               </div>
             </div>
           </article>
@@ -165,36 +195,38 @@
               <h3>Veridian Ridge Precinct</h3>
               <p>Transparent off plan phasing separating completed, under construction, and future amenities with warm pre viewing buyer notes.</p>
               <div class="work-footer">
-                <button type="button" class="work-open-btn" data-modal="veridian">Explore study →</button>
+                <button type="button" class="work-open-btn" data-modal="veridian">
+                  <span>Explore study</span>
+                  <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
               </div>
             </div>
           </article>
         </div>
 
-        <p class="work-footnote">Every live concept site opens in a new browser tab and is clearly labelled as a Ridgeline Studio concept rather than a signed client project.</p>
+        <p class="work-footnote">Every live concept site opens in a new browser tab and is clearly labelled as a Ridgeline Studio concept rather than a signed client project</p>
       </div>
     </section>
 
-    <section class="section-tight hiw-cta-section">
+    <section class="section-tight">
       <div class="container">
-        <div class="hiw-banner">
+        <div class="cta-banner">
           <img
-            class="hiw-banner-bg"
+            class="cta-banner-bg"
             src="https://andileduma.github.io/klipdrift-links/images/fairway-villa.jpg"
             alt="Warm stone residential villa lit at dusk overlooking a green fairway"
           >
-          <div class="hiw-banner-scrim" aria-hidden="true"></div>
-          <div class="hiw-banner-body">
+          <div class="cta-banner-scrim" aria-hidden="true"></div>
+          <div class="cta-banner-body">
             <p class="eyebrow eyebrow-dark">Tailored to your estate</p>
-            <h2>Picture your own community <span class="serif-italic">presented this calmly</span>.</h2>
+            <h2>Picture your own community presented this calmly</h2>
             <p>Every estate we build uses your real landscape, your own architectural palette, and your office's approved rules. Tell us a line about your estate to start.</p>
-            <div class="hiw-banner-actions">
-              <a href="index.html#conversation" class="btn-pill btn-light">
-                Start a conversation <span class="arrow-circle" aria-hidden="true">→</span>
+            <div class="cta-banner-actions">
+              <a href="index.html#conversation" class="btn btn-light">
+                <span>Start a conversation</span>
+                <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </a>
-              <a href="index.html#live-demo" class="btn-pill btn-ghost-dark">
-                Try live enquiry demo
-              </a>
+              <a href="index.html#live-demo" class="btn btn-ghost-dark">Try live enquiry demo</a>
             </div>
           </div>
         </div>
@@ -206,11 +238,13 @@
     <div class="container">
       <div class="footer-top">
         <div>
-          <a href="index.html" class="brand-mark" style="margin-bottom:12px;">
-            <span class="brand-dot" aria-hidden="true"></span>
+          <a href="index.html" class="brand-mark">
+            <svg class="brand-glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2 12L6.5 5.5L9.5 9.5L11.5 7L14 12H2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
             <span>Ridgeline Studio</span>
           </a>
-          <p style="margin:0;max-width:340px;color:var(--ink-muted);">
+          <p class="footer-summary">
             Lifestyle first websites and warm two minute enquiry desks for residential estates, HOA boards, and property developers in KwaZulu Natal and the Western Cape.
           </p>
         </div>
@@ -237,20 +271,22 @@
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 Ridgeline Studio. KwaZulu Natal and Western Cape.</span>
-        <span>All concept estates are clearly labelled as Ridgeline Studio concepts.</span>
+        <span>© 2026 Ridgeline Studio · KwaZulu Natal and Western Cape</span>
+        <span>All concept estates are clearly labelled as Ridgeline Studio concepts</span>
       </div>
     </div>
   </footer>
 
   <a id="floating-demo" class="floating-demo-btn" href="index.html#live-demo" aria-label="Try the live enquiry demo before booking a call">
     <span>Try live enquiry demo</span>
-    <span aria-hidden="true">→</span>
+    <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </a>
 
   <div id="site-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Details">
     <div class="modal-dialog">
-      <button type="button" id="modal-close" class="modal-close" aria-label="Close">✕</button>
+      <button type="button" id="modal-close" class="modal-close" aria-label="Close">
+        <svg class="icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
       <div id="modal-body" class="modal-content"></div>
     </div>
   </div>
