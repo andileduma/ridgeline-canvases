@@ -23,7 +23,7 @@
 
   // Work index filter pills
   const filterPills = document.querySelectorAll('.filter-pill');
-  const workCards = document.querySelectorAll('.work-card');
+  const workCards = document.querySelectorAll('.work-grid .work-card');
 
   filterPills.forEach((pill) => {
     pill.addEventListener('click', () => {
@@ -126,6 +126,57 @@
   const modalClose = document.getElementById('modal-close');
 
   const modalEntries = {
+    'klipdrift': {
+      kind: 'concept',
+      badge: 'Live Ridgeline concept · Blueprint 01',
+      title: 'Klipdrift Links and Country Club',
+      image: 'https://andileduma.github.io/klipdrift-links/images/hero-fairway.jpg',
+      secondaryImage: 'https://andileduma.github.io/klipdrift-links/images/fairway-villa.jpg',
+      facts: [
+        ['Estate archetype', 'Golf and Coastal Estuary Country Club'],
+        ['Setting', '420 Hectares, KwaZulu Natal'],
+        ['Live build', '5 pages with architectural floor plans']
+      ],
+      intro: 'Wake up closer to the game you love, inside a sanctuary your whole family belongs to. Klipdrift Links and Country Club is a complete five page concept website covering Golf Living, Family and Nature, Residences with realistic floor plans, and Club and HOA governance.',
+      before: 'Established golf estates often feel like member scorecard portals, mixing restaurant bookings, tee times, and home buyer enquiries in one reception inbox while leaving families guessing about non golf life.',
+      solved: 'The site opens with dawn links fairways, warm stone clubhouse terraces, and estuary wetland trails before showing residence floor plans with clear room sizes and material palettes. Enquiries separate non resident golf membership from home buyers immediately, answer architectural guidelines in plain English, and follow up with a Day 1 lifestyle note.',
+      last: 'After a couple of weeks, home buyers are no longer queued behind tee time and restaurant requests, architectural questions are answered clearly on first contact, and the sales desk starts each morning with pre briefed private viewings.',
+      liveUrl: 'https://andileduma.github.io/klipdrift-links/'
+    },
+    'oakhaven': {
+      kind: 'concept',
+      badge: 'Live Ridgeline concept · Blueprint 02',
+      title: 'Oakhaven Farmstead and Agrihood',
+      image: 'https://andileduma.github.io/oakhaven-farmstead/images/hero-paddocks.jpg',
+      secondaryImage: 'https://andileduma.github.io/oakhaven-farmstead/images/barn-homestead.jpg',
+      facts: [
+        ['Estate archetype', 'Farmstead and Equestrian Working Agrihood'],
+        ['Setting', '580 Hectares, Winelands and Midlands Valley'],
+        ['Live build', '5 pages with guided homestead enquiry']
+      ],
+      intro: 'Room to breathe, harvest, and ride, where childhood and country living unfold across open sky. Oakhaven Farmstead and Agrihood is a rebuilt five page concept website spanning Orchards and Trails, Life Here, Homesteads, and Architect and HOA clarity.',
+      before: 'Country and equestrian estates sell space and serenity, yet static brochures leave relocating families guessing about stabling, borehole water, barn building palettes, and daily drives to independent schools.',
+      solved: 'A calm editorial narrative walks families through morning paddock rides, seasonal orchards, and valley life before presenting available homestead stands. Equestrian stabling and barn style building questions are answered in plain English, buyers route straight to Sales, stabling queries go to the Farm Manager, and Sunday family viewing requests are captured cleanly.',
+      last: 'After a couple of weeks, fewer repetitive rule questions reach the farm manager, clearer barn guidance reduces email back and forth, and Sunday viewing requests greet the sales team first thing on Monday.',
+      liveUrl: 'https://andileduma.github.io/oakhaven-farmstead/'
+    },
+    'atelier44': {
+      kind: 'concept',
+      badge: 'Live Ridgeline concept · Blueprint 04',
+      title: 'Atelier 44 Residences',
+      image: 'https://andileduma.github.io/atelier-44-residences/images/hero-precinct-dusk.jpg',
+      secondaryImage: 'https://andileduma.github.io/atelier-44-residences/images/level-sky-penthouse.jpg',
+      facts: [
+        ['Estate archetype', 'Apartment Complex and Urban Precinct'],
+        ['Setting', '84 Bespoke Residences, Urban Coastal Ridge'],
+        ['Live build', '6 pages with penthouse and yield guides']
+      ],
+      intro: 'Effortless lock up and go living with morning coffee, quiet remote work lounges, and rooftop sunsets steps away. Atelier 44 Residences is a live six page concept website covering Life in the Precinct, Residences, Penthouse Collection, Ownership Yield, and Resident Concierge.',
+      before: 'Modern apartment precincts juggle three very different conversations: unit buyers, executive leasing prospects, and body corporate resident questions, often all landing on one stretched reception desk.',
+      solved: 'Each visitor path feels tailored from the first click, showcasing daily urban ease, backup power and water resilience, and transparent ownership yield. Behind the site, enquiries sort cleanly between sales, executive leasing, and body corporate desks while answering short term letting and pet rules in plain English.',
+      last: 'After a couple of weeks, sales, leasing, and resident conversations stay cleanly separated, first replies arrive in under two minutes, and each desk starts the morning focused on the right people.',
+      liveUrl: 'https://andileduma.github.io/atelier-44-residences/'
+    },
     'farm-walkthrough': {
       kind: 'walkthrough',
       badge: 'Walkthrough · Built from public information',
@@ -141,61 +192,15 @@
       solved: 'We structured the visit around daily rhythm: morning mist across open pasture, safe family cycling paths, farm gate produce, and calm security before inviting a private viewing. A family asking about small holding rules, pets, and weekend viewings receives a warm plain English reply within two minutes, sorted straight to Sales while HOA questions stay with Estate Management.',
       last: 'After a couple of weeks, first reply time is under two minutes, more enquiries reach the right desk on the first touch, and evening and weekend visitors are booking private viewings. We measure first reply speed, right desk sorting accuracy, and booked private viewings.'
     },
-    'klipdrift': {
-      kind: 'concept',
-      badge: 'Ridgeline concept · Golf Estate',
-      title: 'Klipdrift Links and Country Club',
-      image: 'https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?auto=format&fit=crop&w=1000&q=80',
-      facts: [
-        ['Estate archetype', 'Championship Golf and Country Club'],
-        ['Audience', 'Golf families and multigenerational buyers'],
-        ['Status', 'Ridgeline Studio concept flagship']
-      ],
-      intro: 'Championship fairway living that separates club member traffic from home buyer enquiries and explains estate rules clearly.',
-      before: 'Established golf estates often feel like member scorecard portals, mixing restaurant bookings, tee times, and home enquiries in one reception inbox.',
-      solved: 'Separates non resident golf membership queries from fairway home buyers immediately, explaining architectural stone guidelines in plain English and scheduling a Day 1 clubhouse lifestyle follow up. The lifestyle story opens with dawn fairways, warm stone clubhouse terraces, and safe wetland trails for children.',
-      last: 'After a couple of weeks, home buyers are no longer queued behind member requests, architectural questions are answered clearly, and the sales desk has pre briefed viewing requests ready.'
-    },
-    'oakhaven': {
-      kind: 'concept',
-      badge: 'Ridgeline concept · Farm Like Estate',
-      title: 'Oakhaven Farmstead',
-      image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80',
-      facts: [
-        ['Estate archetype', 'Working Farm and Equestrian Country Estate'],
-        ['Audience', 'Semigrating families and acreage buyers'],
-        ['Status', 'Ridgeline Studio concept flagship']
-      ],
-      intro: 'Pastoral acreage and equestrian paddocks paired with verified school drive times and plain English barn building guidelines.',
-      before: 'Country and equestrian estates sell space and serenity, yet static brochures leave relocating families guessing about stabling, boreholes, and drive times to independent schools.',
-      solved: 'A calm narrative walks visitors through morning paddock rides, open orchards, and verified school and hospital drive times before showing available homestead stands. Equestrian stabling and barn style building questions are answered in plain English, buyers are routed to Sales, stabling queries go to the Farm Manager, and Sunday family viewing requests are captured.',
-      last: 'After a couple of weeks, fewer repetitive rule questions reach the farm manager, clearer barn guidance reduces back and forth, and Sunday viewing requests start Monday with the sales team.'
-    },
-    'atelier44': {
-      kind: 'concept',
-      badge: 'Ridgeline concept · Modern Apartment Complex',
-      title: 'Atelier 44 Residences',
-      image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80',
-      facts: [
-        ['Estate archetype', 'Lock up and go Apartment Sanctuary'],
-        ['Audience', 'Executives, downsizers and investors'],
-        ['Status', 'Ridgeline Studio concept flagship']
-      ],
-      intro: 'Lock up and go residences with calm desk sorting between buyers, executive leasing enquiries, and body corporate questions.',
-      before: 'Modern apartment complexes juggle three very different conversations: unit purchasers, executive tenants, and body corporate resident requests, often all landing on one stressed desk.',
-      solved: 'Sorts sales, letting, and body corporate queries immediately, explains short term letting and pet rules in plain English, and follows up on Day 1 with suite availability. The lifestyle story focuses on effortless daily living: secure access, backup power and water, quiet work lounges, and evening terrace views.',
-      last: 'After a couple of weeks, sales, letting, and resident questions stay cleanly separated, responses are faster, and the right desks start each day ready.',
-      liveUrl: 'https://andileduma.github.io/atelier-44-residences/index.html'
-    },
     'tideline': {
       kind: 'concept',
-      badge: 'Ridgeline concept · Coastal Estate',
+      badge: 'Ridgeline concept · In studio',
       title: 'Tideline Dune Sanctuary',
       image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80',
       facts: [
         ['Estate archetype', 'Eco Coastal Forest and Beachfront Estate'],
         ['Audience', 'Coastal semigrants and holiday homeowners'],
-        ['Status', 'Ridgeline Studio concept flagship']
+        ['Status', 'In studio concept direction (Blueprint 03)']
       ],
       intro: 'Indigenous dune forest living with weekend and holiday enquiry cover so coastal buyers are greeted while visiting the shore.',
       before: 'Coastal estates see their heaviest browsing over weekends and school holidays when offices are closed, while conservation rules sit locked inside large downloadable files.',
@@ -204,13 +209,13 @@
     },
     'veridian': {
       kind: 'concept',
-      badge: 'Ridgeline concept · New Development',
+      badge: 'Ridgeline concept · In studio',
       title: 'Veridian Ridge Precinct',
       image: 'https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=1000&q=80',
       facts: [
         ['Estate archetype', 'Multi Phase Off Plan New Development'],
         ['Audience', 'First phase buyers and long term investors'],
-        ['Status', 'Ridgeline Studio concept flagship']
+        ['Status', 'In studio concept direction (Blueprint 05)']
       ],
       intro: 'Transparent off plan phasing separating completed, under construction, and future amenities with warm pre viewing buyer notes.',
       before: 'Off plan buyers hesitate when phases, transfer duty, and completion dates feel unclear or buried inside sales brochures.',
@@ -306,6 +311,7 @@
     if (entry.kind === 'concept' || entry.kind === 'walkthrough') {
       const title = escapeHtml(entry.title);
       const image = escapeHtml(entry.image || '');
+      const secondaryImage = escapeHtml(entry.secondaryImage || '');
       const intro = escapeHtml(entry.intro || '');
       const before = escapeHtml(entry.before || '');
       const solved = escapeHtml(entry.solved || '');
@@ -313,13 +319,15 @@
 
       bodyHtml = `
         <div class="modal-preview-scroll" tabindex="0" role="region" aria-label="Scrollable website preview">
+          <p class="eyebrow modal-badge">${escapeHtml(entry.badge || '')}</p>
           <p class="eyebrow">Scrollable website preview</p>
           <h3>${title}</h3>
-          ${image ? `<img class="modal-preview-image" src="${image}" alt="">` : ''}
+          ${image ? `<img class="modal-preview-image" src="${image}" alt="${title} hero view">` : ''}
           <div class="modal-preview-section">
             <strong>Concept preview</strong>
             <p>${intro}</p>
           </div>
+          ${secondaryImage ? `<img class="modal-preview-image" src="${secondaryImage}" alt="${title} residence view">` : ''}
           <div class="modal-preview-section">
             <strong>Estate overview</strong>
             <p>${(entry.facts || []).map(([k, v]) => `${escapeHtml(k)}: ${escapeHtml(v)}`).join('. ')}</p>
@@ -374,24 +382,12 @@
     }
 
     modalBody.innerHTML = `
-      ${entry.kind === 'concept' || entry.kind === 'walkthrough' ? '' : ''}
       ${bodyHtml}
       <div class="modal-cta-row">
         ${entry.liveUrl ? `<a href="${escapeHtml(entry.liveUrl)}" class="btn-pill btn-dark" target="_blank" rel="noopener noreferrer">Visit live concept site <span class="arrow-circle">→</span></a>` : ''}
-        <a href="index.html#conversation" class="btn-pill ${entry.liveUrl ? '' : 'btn-dark'}" id="modal-cta-link">Start a conversation <span class="arrow-circle">→</span></a>
+        <a href="index.html#conversation" class="btn-pill ${entry.liveUrl ? 'btn-ghost-light' : 'btn-dark'}" id="modal-cta-link">Start a conversation <span class="arrow-circle">→</span></a>
       </div>
     `;
-
-    // For concept cards, badge is rendered inside sections; keep preview first. Add badge after preview.
-    if (entry.kind === 'concept' || entry.kind === 'walkthrough') {
-      const preview = modalBody.querySelector('.modal-preview-scroll');
-      if (preview) {
-        const badge = document.createElement('p');
-        badge.className = 'eyebrow modal-badge';
-        badge.textContent = entry.badge || '';
-        preview.insertBefore(badge, preview.firstChild);
-      }
-    }
 
     modal.classList.add('open');
     document.body.style.overflow = 'hidden';
@@ -479,6 +475,8 @@
     wizardBack.addEventListener('click', () => {
       if (currentStep > 0) currentStep -= 1;
       renderWizard();
+      const input = currentInput();
+      if (input) input.focus();
     });
   }
 
@@ -487,11 +485,24 @@
       if (!validateCurrent()) return;
       if (currentStep < wizardSteps.length - 1) currentStep += 1;
       renderWizard();
+      const input = currentInput();
+      if (input) input.focus();
     });
   }
 
   if (convForm && convSuccess) {
     renderWizard();
+
+    convForm.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && currentStep < wizardSteps.length - 1) {
+        e.preventDefault();
+        if (!validateCurrent()) return;
+        currentStep += 1;
+        renderWizard();
+        const input = currentInput();
+        if (input) input.focus();
+      }
+    });
 
     convForm.addEventListener('submit', (e) => {
       e.preventDefault();
@@ -548,7 +559,6 @@
         renderScenario('family');
         target.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }
-      // Otherwise the href navigates to the live demo on the homepage.
     });
   }
 })();
