@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fine &amp; Country False Bay | After Hours Property24 Enquiry &amp; Viewing Flow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #FAF9F6;
+      --surface: #F3F0E9;
+      --surface-hover: #ECE7DD;
+      --ink: #1A1A1A;
+      --ink-muted: #4A4742;
+      --ink-soft: #6E6A63;
+      --gold: #B5945B;
+      --gold-soft: rgba(181, 148, 91, 0.14);
+      --hairline: #E2DDD5;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-pill: 999px;
+      --max-w: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* SINGLE CLIENT HEADER */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 249, 246, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+
+    .brand-mark {
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--ink);
+      color: var(--paper);
+      border: 1px solid var(--ink);
+      border-radius: var(--radius-pill);
+      padding: 11px 24px;
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-pill:hover {
+      background: #2E2B27;
+      border-color: #2E2B27;
+      transform: translateY(-1px);
+    }
+
+    .btn-pill-outline {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--hairline);
+    }
+
+    .btn-pill-outline:hover {
+      background: var(--surface);
+      border-color: var(--gold);
+      color: var(--ink);
+    }
+
+    /* SHARED SECTION STYLING */
+    section.band {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    section.band:last-of-type {
+      border-bottom: none;
+      padding-bottom: 56px;
+    }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .serif-h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-variant-numeric: lining-nums;
+      font-size: clamp(2.35rem, 4.4vw, 3.35rem);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      margin-bottom: 20px;
+    }
+
+    .serif-h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-variant-numeric: lining-nums;
+      font-size: clamp(1.85rem, 3.2vw, 2.45rem);
+      font-weight: 500;
+      line-height: 1.15;
+      color: var(--ink);
+      margin-bottom: 24px;
+    }
+
+    .lead {
+      font-size: 1rem;
+      color: var(--ink-muted);
+      line-height: 1.72;
+      max-width: 540px;
+      margin-bottom: 28px;
+    }
+
+    /* SECTION 01: 60/40 HERO + DESK CARD */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
+      gap: 48px;
+      align-items: center;
+    }
+
+    .desk-card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-lg);
+      padding: 28px 30px;
+    }
+
+    .card-eyebrow {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+
+    .status-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--hairline);
+      font-size: 0.92rem;
+    }
+
+    .status-row:last-child {
+      border-bottom: none;
+      padding-bottom: 2px;
+    }
+
+    .status-label {
+      color: var(--ink-muted);
+    }
+
+    .status-value {
+      font-weight: 600;
+      color: var(--ink);
+      text-align: right;
+    }
+
+    /* SECTION 02: 3 SCENARIOS + ONE QUESTION AT A TIME */
+    .scenario-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+
+    .scenario-pill {
+      appearance: none;
+      border: 1px solid var(--hairline);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: var(--radius-pill);
+      padding: 10px 22px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .scenario-pill:hover {
+      border-color: var(--gold);
+    }
+
+    .scenario-pill.active {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+    }
+
+    .scenario-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: 44px;
+      align-items: start;
+    }
+
+    .context-block {
+      padding-top: 8px;
+    }
+
+    .context-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-variant-numeric: lining-nums;
+      font-size: 1.55rem;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 12px;
+      line-height: 1.22;
+    }
+
+    .context-copy {
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+      line-height: 1.72;
+      margin-bottom: 20px;
+    }
+
+    .wa-quote {
+      border-left: 2px solid var(--gold);
+      padding: 10px 0 10px 18px;
+      color: var(--ink);
+      font-size: 0.92rem;
+      line-height: 1.65;
+    }
+
+    .wa-quote-meta {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      margin-bottom: 6px;
+    }
+
+    .question-card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-lg);
+      padding: 28px 30px;
+      min-height: 272px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .question-step {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+
+    .question-back {
+      background: none;
+      border: none;
+      color: var(--ink-soft);
+      font-family: inherit;
+      font-size: 0.78rem;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    .question-prompt {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 18px;
+      line-height: 1.4;
+    }
+
+    .option-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--paper);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: border-color 0.2s ease, background 0.2s ease, transform 0.15s ease;
+    }
+
+    .option-btn:hover {
+      border-color: var(--gold);
+      background: #FFFFFF;
+      transform: translateX(2px);
+    }
+
+    .option-arrow {
+      color: var(--gold);
+      font-size: 1rem;
+    }
+
+    .result-box {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .result-reply {
+      background: var(--paper);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      font-size: 0.91rem;
+      color: var(--ink-muted);
+      line-height: 1.65;
+    }
+
+    .result-reply strong {
+      display: block;
+      color: var(--ink);
+      font-size: 0.85rem;
+      margin-bottom: 6px;
+    }
+
+    .result-route {
+      font-size: 0.86rem;
+      color: var(--ink);
+      padding-top: 6px;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .result-route span {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* SECTION 03: 5-STEP RAIL + 50/50 DAY 1/2 STAGE */
+    .rail-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .rail-step {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-md);
+      padding: 16px 14px;
+      text-align: center;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.2s ease;
+    }
+
+    .rail-step:hover {
+      border-color: var(--gold);
+    }
+
+    .rail-step.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--paper);
+    }
+
+    .rail-step-num {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 5px;
+    }
+
+    .rail-step-label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: inherit;
+    }
+
+    .stage-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .stage-card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+    }
+
+    .tab-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .tab-pill {
+      border: 1px solid var(--hairline);
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: var(--radius-pill);
+      padding: 8px 18px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-pill.active {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+    }
+
+    .stage-copy {
+      font-size: 0.93rem;
+      color: var(--ink-muted);
+      line-height: 1.7;
+    }
+
+    .handoff-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .handoff-list li {
+      font-size: 0.93rem;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .handoff-arrow {
+      color: var(--gold);
+      margin: 0 6px;
+    }
+
+    .handoff-note {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      line-height: 1.65;
+      padding-top: 12px;
+      border-top: 1px solid var(--hairline);
+    }
+
+    /* SECTION 04: BEFORE VS AFTER + RULES Q&A */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    .compare-card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+    }
+
+    .compare-card.guided {
+      border-color: var(--gold);
+    }
+
+    .compare-copy {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+      line-height: 1.72;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 18px 24px;
+      text-align: left;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+    }
+
+    .faq-icon {
+      font-size: 1.2rem;
+      color: var(--gold);
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 24px 20px 24px;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      line-height: 1.7;
+    }
+
+    .faq-item.open .faq-panel {
+      display: block;
+    }
+
+    /* MINIMAL FOOTER */
+    .site-footer {
+      border-top: 1px solid var(--hairline);
+      padding: 28px 0 36px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+    }
+
+    .footer-sep {
+      color: var(--gold);
+      margin: 0 8px;
+    }
+
+    /* RESPONSIVE MOBILE (390px) */
+    @media (max-width: 860px) {
+      .container {
+        padding: 0 20px;
+      }
+
+      .header-inner {
+        height: 68px;
+      }
+
+      .brand-mark {
+        font-size: 0.74rem;
+        letter-spacing: 0.12em;
+      }
+
+      .btn-pill {
+        padding: 9px 16px;
+        font-size: 0.8rem;
+      }
+
+      section.band {
+        padding: 48px 0;
+      }
+
+      .hero-grid,
+      .scenario-grid,
+      .stage-grid,
+      .compare-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .rail-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .rail-step:last-child {
+        grid-column: 1 / -1;
+      }
+
+      .desk-card,
+      .question-card,
+      .stage-card,
+      .compare-card {
+        padding: 22px 20px;
+      }
+
+      .faq-trigger {
+        padding: 16px 18px;
+      }
+
+      .faq-panel {
+        padding: 0 18px 18px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#section-01">FINE &amp; COUNTRY FALSE BAY</a>
+      <a class="btn-pill" href="#section-02">Try Live Enquiry</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 01: 60/40 HERO + DESK CARD -->
+    <section class="band" id="section-01">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">FALSE BAY COASTAL DESK</div>
+          <h1 class="serif-h1">After Hours Property24<br />Enquiry &amp; Viewing Flow</h1>
+          <p class="lead">Built for Fine &amp; Country False Bay so evening and weekend Property24 WhatsApp messages receive a clear answer within two minutes and route qualified viewings straight to your team.</p>
+          <a class="btn-pill" href="#section-02">Test Live Flow</a>
+        </div>
+
+        <aside class="desk-card" aria-label="Current Desk Status">
+          <div class="card-eyebrow">CURRENT DESK STATUS</div>
+          <div class="status-row">
+            <span class="status-label">Monday to Friday</span>
+            <span class="status-value">09:00 to 16:00</span>
+          </div>
+          <div class="status-row">
+            <span class="status-label">Saturday and Sunday</span>
+            <span class="status-value">Closed</span>
+          </div>
+          <div class="status-row">
+            <span class="status-label">Primary Source</span>
+            <span class="status-value">Property24 WhatsApp</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 02: 3 SCENARIOS + ONE QUESTION AT A TIME FORM -->
+    <section class="band" id="section-02">
+      <div class="container">
+        <div class="eyebrow">02 / VISITOR SCENARIOS</div>
+        <h2 class="serif-h2">See How Evening &amp; Weekend Enquiries Are Handled</h2>
+
+        <div class="scenario-pills" role="tablist" aria-label="Visitor Scenarios">
+          <button class="scenario-pill active" type="button" data-scenario="buyer" role="tab" aria-selected="true">Evening Property24 Buyer</button>
+          <button class="scenario-pill" type="button" data-scenario="rental" role="tab" aria-selected="false">Weekend Rental Enquiry</button>
+          <button class="scenario-pill" type="button" data-scenario="family" role="tab" aria-selected="false">Relocating Family</button>
+        </div>
+
+        <div class="scenario-grid">
+          <div class="context-block">
+            <div class="card-eyebrow">SCENARIO CONTEXT</div>
+            <h3 class="context-title" id="ctx-title">Evening Property24 Buyer at 19:45</h3>
+            <p class="context-copy" id="ctx-copy">A prospective buyer finishes work and taps the Property24 WhatsApp option on a Fish Hoek coastal listing. Instead of waiting until 09:00 the next day, they receive a warm reply under two minutes and answer three simple questions.</p>
+            <div class="wa-quote">
+              <span class="wa-quote-meta" id="ctx-meta">PROPERTY24 WHATSAPP MESSAGE</span>
+              <span id="ctx-quote">"Good evening, is the three bedroom home in Fish Hoek still available to view this week?"</span>
+            </div>
+          </div>
+
+          <div class="question-card" id="flow-card" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: 5-STEP ROUTING RAIL + 50/50 DAY 1/2 STAGE -->
+    <section class="band" id="section-03">
+      <div class="container">
+        <div class="eyebrow">03 / DESK ROUTING &amp; RECOVERY</div>
+        <h2 class="serif-h2">From Property24 Message to CRM Dashboard</h2>
+
+        <div class="rail-grid" role="tablist" aria-label="Five Step Routing Rail">
+          <button class="rail-step active" type="button" data-step="0">
+            <span class="rail-step-num">STEP 1</span>
+            <span class="rail-step-label">Message Arrives</span>
+          </button>
+          <button class="rail-step" type="button" data-step="1">
+            <span class="rail-step-num">STEP 2</span>
+            <span class="rail-step-label">Instant Answer</span>
+          </button>
+          <button class="rail-step" type="button" data-step="2">
+            <span class="rail-step-num">STEP 3</span>
+            <span class="rail-step-label">Guided Sort</span>
+          </button>
+          <button class="rail-step" type="button" data-step="3">
+            <span class="rail-step-num">STEP 4</span>
+            <span class="rail-step-label">CRM Dashboard</span>
+          </button>
+          <button class="rail-step" type="button" data-step="4">
+            <span class="rail-step-num">STEP 5</span>
+            <span class="rail-step-label">Viewing Booked</span>
+          </button>
+        </div>
+
+        <div class="stage-grid">
+          <div class="stage-card">
+            <div class="tab-row" role="tablist" aria-label="Quiet Buyer Recovery Tabs">
+              <button class="tab-pill active" type="button" data-tab="day1" role="tab" aria-selected="true">Day 1 Check In</button>
+              <button class="tab-pill" type="button" data-tab="day2" role="tab" aria-selected="false">Day 2 Invite</button>
+            </div>
+            <p class="stage-copy" id="recovery-copy">If a Property24 buyer or tenant stops replying after their first evening enquiry, a calm check in reaches out the next morning with helpful Fish Hoek, Simon's Town, or Glencairn context and zero pressure.</p>
+          </div>
+
+          <div class="stage-card">
+            <div class="card-eyebrow">CRM DASHBOARD HANDOFF</div>
+            <ul class="handoff-list">
+              <li>Rentals <span class="handoff-arrow">&#8594;</span> sarahwebb@fineandcountry.com</li>
+              <li>Sales <span class="handoff-arrow">&#8594;</span> falsebay@fineandcountry.com</li>
+            </ul>
+            <p class="handoff-note" id="step-note">Every Property24 WhatsApp message arriving after 16:00 or over the weekend enters the False Bay desk immediately without waiting for Monday morning.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: BEFORE VS AFTER + RULES Q&A -->
+    <section class="band" id="section-04">
+      <div class="container">
+        <div class="eyebrow">04 / BEFORE VS AFTER &amp; RULES Q&amp;A</div>
+
+        <div class="compare-grid">
+          <div class="compare-card">
+            <div class="card-eyebrow">AFTER 4 PM TODAY</div>
+            <p class="compare-copy">Property24 WhatsApp messages arriving after 16:00 on weekdays or over Saturday and Sunday sit waiting while the Fish Hoek office is closed. Warm buyers often message the next listing on the portal before Monday at 09:00.</p>
+          </div>
+          <div class="compare-card guided">
+            <div class="card-eyebrow">WITH GUIDED DESK</div>
+            <p class="compare-copy">Every evening and weekend Property24 WhatsApp enquiry receives an accurate answer within two minutes, confirms sales or rental intent one question at a time, and places ready viewing details straight into your dashboard.</p>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>How are pet friendly rental rules in Glencairn answered?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              Each reply follows Fine &amp; Country False Bay's official listing and rental guidelines. For a Glencairn rental, the desk shares the exact pet policy for that home, captures move in timing and budget, and routes the qualified enquiry straight to Sarah Webb at sarahwebb@fineandcountry.com.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>How do Fish Hoek &amp; Simon's Town viewing slots route at 09:00?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              All evening and weekend viewing preferences are grouped cleanly by suburb and intent. Before your Fish Hoek office opens at 09:00, sales requests sit with falsebay@fineandcountry.com and rental requests sit with sarahwebb@fineandcountry.com inside your dashboard.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Does this change our Property24 WhatsApp channel or Fish Hoek phone line?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              No. Your Property24 WhatsApp reply option and Fish Hoek office line (+27 (0)21 782 5934) stay exactly as your clients know them. The guided desk simply covers after hours and weekends so no warm enquiry slips away.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Fine &amp; Country False Bay Preview</div>
+      <div>Ridgeline Studio<span class="footer-sep">|</span>073 946 3659</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const SCENARIOS = {
+        buyer: {
+          title: "Evening Property24 Buyer at 19:45",
+          copy: "A prospective buyer finishes work and taps the Property24 WhatsApp option on a Fish Hoek coastal listing. Instead of waiting until 09:00 the next day, they receive a warm reply under two minutes and answer three simple questions.",
+          meta: "PROPERTY24 WHATSAPP MESSAGE",
+          quote: "\"Good evening, is the three bedroom home in Fish Hoek still available to view this week?\""
+        },
+        rental: {
+          title: "Weekend Rental Enquiry on Saturday at 11:20",
+          copy: "A tenant browsing Property24 over the weekend asks about a Glencairn sea view rental and pet approval. The desk applies your official rental rules immediately and prepares a clean summary for Sarah Webb.",
+          meta: "SATURDAY PROPERTY24 WHATSAPP",
+          quote: "\"Hi there, we saw the Glencairn home on Property24. Are small pets allowed and when can we view?\""
+        },
+        family: {
+          title: "Relocating Family Comparing South Peninsula Homes",
+          copy: "A family planning a move to Simon's Town or Fish Hoek messages on Sunday afternoon with school and commute questions. They are guided one question at a time and booked for a weekday viewing window.",
+          meta: "SUNDAY PROPERTY24 WHATSAPP",
+          quote: "\"Hello, we are relocating to the South Peninsula and would love to compare family homes in Simon's Town and Fish Hoek.\""
+        }
+      };
+
+      const STEP_NOTES = [
+        "Every Property24 WhatsApp message arriving after 16:00 or over the weekend enters the False Bay desk immediately without waiting for Monday morning.",
+        "Within two minutes, the buyer or tenant receives a calm, accurate answer grounded in Fine & Country False Bay listing details and rental rules.",
+        "Three short questions asked one at a time confirm sales or rental intent, preferred South Peninsula suburb, budget range, and viewing days.",
+        "Qualified summaries route directly into your CRM dashboard: rentals to sarahwebb@fineandcountry.com and sales to falsebay@fineandcountry.com.",
+        "Your Fish Hoek team walks in at 09:00 with confirmed weekday viewing requests ready to lock in without chasing cold numbers."
+      ];
+
+      const RECOVERY_COPY = {
+        day1: "If a Property24 buyer or tenant stops replying after their first evening enquiry, a calm check in reaches out the next morning with helpful Fish Hoek, Simon's Town, or Glencairn context and zero pressure.",
+        day2: "On the second day, a simple viewing invitation lets them pick an open weekday slot between 09:00 and 16:00. Quiet enquiries return on their own with zero manual chasing from your team."
+      };
+
+      const state = {
+        scenario: "buyer",
+        step: 1,
+        intent: null,
+        suburb: null,
+        budgetDates: null
+      };
+
+      const flowCard = document.getElementById("flow-card");
+      const ctxTitle = document.getElementById("ctx-title");
+      const ctxCopy = document.getElementById("ctx-copy");
+      const ctxMeta = document.getElementById("ctx-meta");
+      const ctxQuote = document.getElementById("ctx-quote");
+
+      function renderFlow() {
+        if (state.step === 1) {
+          flowCard.innerHTML = `
+            <div>
+              <div class="question-step"><span>QUESTION 1 OF 3</span></div>
+              <div class="question-prompt">Are you looking to buy or rent in False Bay?</div>
+              <div class="option-stack">
+                <button class="option-btn" type="button" data-q1="Buying a Home">
+                  <span>Buying a Home</span><span class="option-arrow">&#8594;</span>
+                </button>
+                <button class="option-btn" type="button" data-q1="Long Term or Holiday Rental">
+                  <span>Long Term or Holiday Rental</span><span class="option-arrow">&#8594;</span>
+                </button>
+              </div>
+            </div>
+          `;
+          flowCard.querySelectorAll("[data-q1]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              state.intent = btn.getAttribute("data-q1");
+              state.step = 2;
+              renderFlow();
+            });
+          });
+          return;
+        }
+
+        if (state.step === 2) {
+          flowCard.innerHTML = `
+            <div>
+              <div class="question-step">
+                <span>QUESTION 2 OF 3</span>
+                <button class="question-back" type="button" id="q-back">Back</button>
+              </div>
+              <div class="question-prompt">Which False Bay area are you exploring?</div>
+              <div class="option-stack">
+                <button class="option-btn" type="button" data-q2="Fish Hoek">
+                  <span>Fish Hoek</span><span class="option-arrow">&#8594;</span>
+                </button>
+                <button class="option-btn" type="button" data-q2="Simon's Town">
+                  <span>Simon's Town</span><span class="option-arrow">&#8594;</span>
+                </button>
+                <button class="option-btn" type="button" data-q2="Glencairn & South Peninsula">
+                  <span>Glencairn &amp; South Peninsula</span><span class="option-arrow">&#8594;</span>
+                </button>
+              </div>
+            </div>
+          `;
+          document.getElementById("q-back").addEventListener("click", () => {
+            state.step = 1;
+            renderFlow();
+          });
+          flowCard.querySelectorAll("[data-q2]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              state.suburb = btn.getAttribute("data-q2");
+              state.step = 3;
+              renderFlow();
+            });
+          });
+          return;
+        }
+
+        if (state.step === 3) {
+          const isRental = state.intent && state.intent.indexOf("Rental") !== -1;
+          const opts = isRental
+            ? [
+                "R18,000 to R30,000 monthly | Weekday Morning",
+                "R30,000+ coastal rental | Weekday Afternoon"
+              ]
+            : [
+                "R2.5m to R4.5m | Weekday Morning (09:00 to 12:00)",
+                "R4.5m+ coastal home | Weekday Afternoon (12:00 to 16:00)"
+              ];
+          flowCard.innerHTML = `
+            <div>
+              <div class="question-step">
+                <span>QUESTION 3 OF 3</span>
+                <button class="question-back" type="button" id="q-back">Back</button>
+              </div>
+              <div class="question-prompt">What budget range and viewing window suits you best?</div>
+              <div class="option-stack">
+                ${opts.map((o) => `
+                  <button class="option-btn" type="button" data-q3="${o}">
+                    <span>${o}</span><span class="option-arrow">&#8594;</span>
+                  </button>
+                `).join("")}
+              </div>
+            </div>
+          `;
+          document.getElementById("q-back").addEventListener("click", () => {
+            state.step = 2;
+            renderFlow();
+          });
+          flowCard.querySelectorAll("[data-q3]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              state.budgetDates = btn.getAttribute("data-q3");
+              state.step = 4;
+              renderFlow();
+            });
+          });
+          return;
+        }
+
+        const isRental = state.intent && state.intent.indexOf("Rental") !== -1;
+        const deskName = isRental ? "Sarah Webb (Rentals)" : "False Bay Sales Desk";
+        const deskEmail = isRental ? "sarahwebb@fineandcountry.com" : "falsebay@fineandcountry.com";
+
+        flowCard.innerHTML = `
+          <div class="result-box">
+            <div class="question-step">
+              <span>INSTANT TAILORED REPLY</span>
+              <button class="question-back" type="button" id="q-reset">Try Again</button>
+            </div>
+            <div class="result-reply">
+              <strong>Sent on WhatsApp within two minutes:</strong>
+              "Thank you for reaching out to Fine &amp; Country False Bay regarding ${state.intent.toLowerCase()} options in ${state.suburb}. We have noted your preference (${state.budgetDates}) and logged your viewing request for our Fish Hoek office opening at 09:00."
+            </div>
+            <div class="result-route">
+              <span>CRM Handoff:</span> Routed to ${deskName} (${deskEmail}) with full suburb, budget, and viewing window ready.
+            </div>
+          </div>
+        `;
+        document.getElementById("q-reset").addEventListener("click", () => {
+          state.step = 1;
+          state.intent = null;
+          state.suburb = null;
+          state.budgetDates = null;
+          renderFlow();
+        });
+      }
+
+      // Scenario pills
+      document.querySelectorAll(".scenario-pill").forEach((pill) => {
+        pill.addEventListener("click", () => {
+          document.querySelectorAll(".scenario-pill").forEach((p) => {
+            p.classList.remove("active");
+            p.setAttribute("aria-selected", "false");
+          });
+          pill.classList.add("active");
+          pill.setAttribute("aria-selected", "true");
+          const key = pill.getAttribute("data-scenario");
+          const s = SCENARIOS[key];
+          state.scenario = key;
+          state.step = 1;
+          ctxTitle.textContent = s.title;
+          ctxCopy.textContent = s.copy;
+          ctxMeta.textContent = s.meta;
+          ctxQuote.textContent = s.quote;
+          renderFlow();
+        });
+      });
+
+      // 5-Step rail
+      const stepNoteEl = document.getElementById("step-note");
+      document.querySelectorAll(".rail-step").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".rail-step").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          const idx = Number(btn.getAttribute("data-step"));
+          stepNoteEl.textContent = STEP_NOTES[idx];
+        });
+      });
+
+      // Day 1 / Day 2 tabs
+      const recoveryCopyEl = document.getElementById("recovery-copy");
+      document.querySelectorAll(".tab-pill").forEach((tab) => {
+        tab.addEventListener("click", () => {
+          document.querySelectorAll(".tab-pill").forEach((t) => {
+            t.classList.remove("active");
+            t.setAttribute("aria-selected", "false");
+          });
+          tab.classList.add("active");
+          tab.setAttribute("aria-selected", "true");
+          recoveryCopyEl.textContent = RECOVERY_COPY[tab.getAttribute("data-tab")];
+        });
+      });
+
+      // FAQ accordion
+      document.querySelectorAll(".faq-trigger").forEach((trigger) => {
+        trigger.addEventListener("click", () => {
+          const item = trigger.closest(".faq-item");
+          const isOpen = item.classList.contains("open");
+          item.classList.toggle("open", !isOpen);
+          trigger.setAttribute("aria-expanded", String(!isOpen));
+          trigger.querySelector(".faq-icon").textContent = !isOpen ? "×" : "+";
+        });
+      });
+
+      renderFlow();
+    })();
+  </script>
+</body>
+</html>
